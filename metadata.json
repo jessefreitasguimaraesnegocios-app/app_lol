@@ -1,0 +1,5 @@
+{
+  "name": "Nexus Insight: LoL Strategic Advisor",
+  "description": "A sophisticated LoL statistics and real-time strategic advisor providing champion select counters, enemy-specific pick suggestions, and dynamic itemization guidance powered by Gemini AI.",
+  "requestFramePermissions": []
+}
